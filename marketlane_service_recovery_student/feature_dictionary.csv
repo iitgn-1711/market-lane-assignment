@@ -1,0 +1,15 @@
+feature,family,lookback,availability
+delivered_orders_prev_3m,Purchase,3 months,placed and status_updated before cutoff
+delivered_orders_prev_6m,Purchase,6 months,placed and status_updated before cutoff
+sales_prev_3m_inr,Purchase,3 months,delivered status known before cutoff; line totals
+sales_prev_6m_inr,Purchase,6 months,delivered status known before cutoff; line totals
+avg_basket_prev_6m_inr,Purchase,6 months,order status known before cutoff
+days_since_last_delivered,Purchase,all prior,last qualifying order known before cutoff
+late_deliveries_prev_3m,Fulfillment,3 months,delivered_at before cutoff
+avg_days_late_prior,Fulfillment,all prior,delivered_at before cutoff
+tickets_prev_3m,Support,3 months,opened_at before cutoff
+open_tickets_asof,Support,all prior,opened before cutoff and unresolved at cutoff
+sessions_prev_1m,Engagement,1 month,started_at before cutoff; deduplicated
+cart_adds_prev_1m,Engagement,1 month,started_at before cutoff
+mean_rating_prior,Feedback,all prior,submitted_at before cutoff
+outreach_prev_3m,Outreach,3 months,contacted_at before cutoff
